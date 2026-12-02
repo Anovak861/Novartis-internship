@@ -1,0 +1,17 @@
+# Large / reproducible artifacts are not committed.
+data/*
+!data/generated
+data/generated/*
+!data/generated/.gitkeep
+
+# Heavy result caches: keep the small CSVs, plots and provenance; drop the pickles
+# and any batch-built DSD matrices / embeddings.
+results/**/*.pkl
+results/dsd_cache/*.npy
+results/dsd_cache/*.nodes.pkl
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

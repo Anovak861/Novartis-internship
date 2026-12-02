@@ -1,0 +1,19 @@
+# dsd-methods — Python dependencies (pinned to the versions the results were
+# produced with; Python 3.14).
+#
+# The DSD / LCD / HDBSCAN code in src/dsd_methods/ is a self-contained,
+# vendored snapshot (all imports are relative), so only the stack below is
+# needed.
+
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.9.0
+networkx==3.6.1
+matplotlib==3.11.0
+umap-learn==0.5.12
+
+# notebook / kernel tooling
+ipykernel==7.3.0
+nbformat==5.10.4
+nbconvert==7.16.6

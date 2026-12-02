@@ -1,0 +1,8 @@
+# Inputs are downloaded and outputs regenerated; neither is committed.
+data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

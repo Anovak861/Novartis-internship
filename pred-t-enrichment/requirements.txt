@@ -1,0 +1,18 @@
+# pred-T enrichment — Python dependencies (pinned to the versions the
+# experiment was developed and validated against; Python 3.14).
+#
+# The DSD routines are vendored in src/study_bias_pruning/dsd.py, so only the
+# scientific Python stack below is required.
+
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.9.0
+xgboost==3.3.0
+networkx==3.6.1
+matplotlib==3.11.0
+umap-learn==0.5.12
+
+# notebook / kernel tooling
+ipykernel==7.3.0
+nbformat==5.10.4
